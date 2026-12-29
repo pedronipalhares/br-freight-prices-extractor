@@ -1,0 +1,22 @@
+{
+  "name": "Brazil · Freight prices",
+  "hosts": [
+    "portaldeinformacoes.conab.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_freight_prices",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_FREIGHT_PRICES.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
